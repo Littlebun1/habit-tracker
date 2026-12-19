@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "习惯打卡",
+    "slug": "habit-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F7FB",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.littlebuns.habittracker",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#4F7CFF"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d89d9a3f-9dc8-4d48-9061-7dfb2f858956"
+      }
+    }
+  }
+}
