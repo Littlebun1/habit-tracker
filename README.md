@@ -17,13 +17,9 @@
 
 ## 截图
 
-> 待补充：在 `assets/screenshots/` 放 2~3 张手机截图后，取消下面的注释即可。
-
-<!--
 | 今日 | 日历 | 统计 |
 |---|---|---|
 | ![今日](assets/screenshots/today.png) | ![日历](assets/screenshots/calendar.png) | ![统计](assets/screenshots/stats.png) |
--->
 
 ## 技术栈
 
