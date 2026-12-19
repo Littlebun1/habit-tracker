@@ -24,7 +24,7 @@ Write-Host "==> [1/4] 检查 Node.js" -ForegroundColor Cyan
 
 $nodePath = (Get-Command node -ErrorAction SilentlyContinue).Source
 if (-not $nodePath) {
-    $fallbackDir = "C:\Users\Littlebuns\nodejs\node-v26.13.1-win-x64"
+    $fallbackDir = Join-Path $env:USERPROFILE "nodejs\node-v26.13.1-win-x64"
     if (Test-Path (Join-Path $fallbackDir "node.exe")) {
         $env:Path = "$fallbackDir;" + $env:Path
         $nodePath = Join-Path $fallbackDir "node.exe"
