@@ -92,6 +92,9 @@ habit-tracker/
 - 卸载 App 会清空数据，请谨慎
 - 以后计划加「导出 / 导入备份」功能
 
+## 构建说明
+本项目使用 Expo EAS 云端构建。`app.json` 中的 `projectId` / `owner` 为作者本地构建配置；如果你 fork 本项目，请先运行 `npx eas init` 关联到你自己的 Expo 账号后再执行 `一键打包.bat`。
+
 ## 常见问题
 
 **Q: npm install 很慢或报网络错误？**
