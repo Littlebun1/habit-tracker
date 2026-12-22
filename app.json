@@ -19,7 +19,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": "d89d9a3f-9dc8-4d48-9061-7dfb2f858956"
+        "projectId": "YOUR_EAS_PROJECT_ID"
       }
     }
   }
