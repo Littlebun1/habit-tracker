@@ -25,6 +25,8 @@ type HabitsContextValue = {
     patch: Partial<Pick<Habit, 'name' | 'emoji' | 'color'>>,
   ) => void;
   deleteHabit: (id: string) => void;
+  /** 导入备份：整体替换全部数据 */
+  replaceAll: (next: AppData) => void;
 };
 
 const HabitsContext = createContext<HabitsContextValue | null>(null);
@@ -103,6 +105,10 @@ export function HabitsProvider({ children }: { children: React.ReactNode }) {
     });
   }, []);
 
+  const replaceAll = useCallback((next: AppData) => {
+    setData({ habits: next.habits, checkIns: next.checkIns });
+  }, []);
+
   const value = useMemo<HabitsContextValue>(
     () => ({
       ready,
@@ -113,8 +119,9 @@ export function HabitsProvider({ children }: { children: React.ReactNode }) {
       addHabit,
       updateHabit,
       deleteHabit,
+      replaceAll,
     }),
-    [ready, data, isDone, toggleCheck, addHabit, updateHabit, deleteHabit],
+    [ready, data, isDone, toggleCheck, addHabit, updateHabit, deleteHabit, replaceAll],
   );
 
   return <HabitsContext.Provider value={value}>{children}</HabitsContext.Provider>;
